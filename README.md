@@ -2,7 +2,7 @@
 
 **`Desenvolvedor`**
 
-Me chamo Murilo Sudou, sou natural de Santa Catarina, e atualmente curso o 5º semestre de Engenharia de Software na UGV. Além da graduação, sou um entusiasta do autodidatismo e utilizo cursos e conteúdos online para construir uma base sólida em Java, Programação Orientada a Objetos (POO). Sou apaixonado por tecnologia e tenho como objetivo futuro me especializar na área de Cibersegurança".
+Me chamo Murilo Sudou, sou natural de Santa Catarina, e atualmente curso o 5º semestre de Engenharia de Software na UGV. Além da graduação, sou um entusiasta do autodidatismo e utilizo cursos e conteúdos online para construir uma base sólida em Java, Programação Orientada a Objetos (POO). Sou apaixonado por tecnologia e tenho como objetivo futuro me especializar na área de Cibersegurança.
 
 ---
 
